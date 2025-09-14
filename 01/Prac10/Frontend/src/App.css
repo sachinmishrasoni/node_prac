@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: #7fffd4;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+}
+.header ul{
+    display: flex;
+}
+.header ul li{
+    list-style: none;
+    padding: 5px 10px;
+    margin: 0 10px;
+    background-color: orchid;
+    border-radius: 5px;
+    
+}
+
+@keyframes mywidth {
+    from{width: 0%;}
+    to{width: 50%;}
+}

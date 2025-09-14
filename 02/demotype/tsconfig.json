@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES6",                         // Output JS version
+    "module": "commonjs",                    // Use CommonJS for modules (Node.js default)
+    "strict": true,                          // Enable strict mode for better type checking
+    "esModuleInterop": true,                 // Enable compatibility for importing CommonJS modules
+    "skipLibCheck": true,                    // Skip type checking of declaration files (for performance)
+    "forceConsistentCasingInFileNames": true, // Ensure consistent casing in file names
+    "outDir": "./dist",                      // Output directory for compiled files
+    "rootDir": "./src"                       // Input directory for source files
+  },
+  "include": [
+    "src/**/*.ts"                             // Include all TypeScript files in the 'src' folder
+  ],
+  "exclude": [
+    "node_modules"                           // Exclude node_modules from compilation
+  ]
+}
